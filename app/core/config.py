@@ -1,6 +1,8 @@
 from pydantic_settings import BaseSettings, SettingsConfigDict
 from pydantic import PostgresDsn
 from typing import Literal
+
+
 class Settings(BaseSettings):
 
     app_name: str = "TaskFlow"
